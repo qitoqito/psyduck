@@ -329,7 +329,7 @@ import {fileURLToPath, pathToFileURL} from 'url';
             }
         }
     }
-    let jsPath = pathToFileURL(\`\${abspath}/parse/\${type}/\${map}.js\`).href
+    let jsPath = pathToFileURL(\`\${abspath}/parse/\${type}/${map}.js\`).href
     let psyDuck = await import (jsPath)
     let main = new psyDuck.Main()
     await main.init(params)
